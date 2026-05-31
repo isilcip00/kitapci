@@ -10,6 +10,11 @@ Software Persona Yazılım Mesleki Gelişim Programı kapsamında, Flutter SDK v
 ✅ Varlık yönetimi (Assets) ile entegre görsel sunumu
 ✅ Temiz ve modüler kod yapısı (`lib/` dizini altında organize edilmiş mimari)
 
+## 🛠️ Kullanılan Sürümler
+
+* **Flutter Versiyonu:** Flutter 3.22.0
+* **Dart Versiyonu:** Dart 3.4.0
+
 ## 📦 Kurulum
 
 Uygulamayı yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları takip edebilirsiniz:
